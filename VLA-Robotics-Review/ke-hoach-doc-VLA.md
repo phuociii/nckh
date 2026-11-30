@@ -2,7 +2,6 @@
 
 **Bài báo:** Kawaharazuka et al., *Vision-Language-Action Models for Robotics: A Review Towards Real-World Applications*, IEEE Access, 2025
 **Số người đọc:** 2 (A và B)
-**Hạn trình bày với thầy:** Thứ 6, 11/12/2026
 
 ---
 
