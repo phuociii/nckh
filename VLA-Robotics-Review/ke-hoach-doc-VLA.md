@@ -64,17 +64,6 @@ Chỉ cần nắm các mô hình đại diện, không cần đi hết tài li�
 
 ---
 
-## Lịch trình
-
-| Thời gian | Việc |
-|---|---|
-| T3–T4 (1–2/12) | Cả hai đọc phần chung. Tối T4 họp 30 phút để thống nhất thuật ngữ. |
-| T5–CN (3–6/12) | Mỗi người đọc phần riêng theo thứ tự ở trên. |
-| T2 (7/12) | Giảng chéo: mỗi người giảng phần mình cho người kia trong khoảng 40 phút. |
-| T3–T4 (8–9/12) | Mỗi người làm slide phần mình rồi ghép lại. |
-| T5 (10/12) | Tập trình bày và chuẩn bị câu hỏi phản biện. |
-| **T6 (11/12)** | **Trình bày với thầy.** |
-
 ## Thứ tự trình bày
 
 1. **A:** mở đầu (I, II)
